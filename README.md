@@ -37,10 +37,9 @@ Currently studying: CS50P Harvard + Foundational Mathematics
 
 ## Repository structure
 
-learning-journal/
-├── fases/           ← weekly progress notes per phase
-├── idiomas/         ← French (target: DELF B2) and English (target: TOEFL 90+)
-└── candidaturas/    ← application notes and documents checklist
+| learning-journal |
+| Phases | Weekly progress notes per phase |
+| Study- | Every study progress that I made |
 
 ---
 
@@ -56,4 +55,4 @@ learning-journal/
 
 ## Contact
 
-[LinkedIn](https://linkedin.com/in/) · [GitHub](https://github.com/PolianaMaia)
+[LinkedIn](https://www.linkedin.com/in/poliana-maia-85b15826b/) · [GitHub](https://github.com/PolianaMaia)
