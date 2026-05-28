@@ -38,6 +38,7 @@ Currently studying: CS50P Harvard + Foundational Mathematics
 ## Repository structure
 
 | learning-journal |
+|---|---|
 | Phases | Weekly progress notes per phase |
 | Study- | Every study progress that I made |
 
